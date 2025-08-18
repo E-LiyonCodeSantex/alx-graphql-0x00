@@ -1,0 +1,16 @@
+{
+  "errors": [
+    {
+      "message": "Unknown argument \"pages\" on field \"characters\" of type \"Query\". Did you mean \"page\"?",
+      "locations": [
+        {
+          "line": 2,
+          "column": 14
+        }
+      ],
+      "extensions": {
+        "code": "GRAPHQL_VALIDATION_FAILED"
+      }
+    }
+  ]
+}
