@@ -1,0 +1,10 @@
+query{
+    characters(pages: 3){
+        results{
+            id
+            name
+            status
+            image
+        }
+    }
+}
